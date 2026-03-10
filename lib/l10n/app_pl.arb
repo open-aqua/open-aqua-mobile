@@ -1,0 +1,109 @@
+{
+  "@@locale": "pl",
+
+  "appName": "Open Aqua",
+  "@appName": {
+    "description": "Application name displayed on splash screen"
+  },
+
+  "versionLabel": "Version {version}",
+  "@versionLabel": {
+    "description": "Version label on splash screen",
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "1.0.0"
+      }
+    }
+  },
+
+  "onboardingTitle1": "Twoje akwarium pod kontrol\u0105",
+  "@onboardingTitle1": {
+    "description": "Title for onboarding page 1"
+  },
+
+  "onboardingSubtitle1": "Monitoruj parametry wody w czasie rzeczywistym i zadbaj o zdrowie swoich mieszka\u0144c\u00f3w",
+  "@onboardingSubtitle1": {
+    "description": "Subtitle for onboarding page 1"
+  },
+
+  "onboardingNext": "Dalej",
+  "@onboardingNext": {
+    "description": "Next button label on onboarding page 1"
+  },
+
+  "onboardingTitle2": "Do\u0142\u0105cz do \u015bwiata akwarystyki",
+  "@onboardingTitle2": {
+    "description": "Title for onboarding page 2"
+  },
+
+  "onboardingSubtitle2": "Zarz\u0105dzaj swoimi akwariami, \u015bled\u017a parametry i odkrywaj nowe gatunki",
+  "@onboardingSubtitle2": {
+    "description": "Subtitle for onboarding page 2"
+  },
+
+  "onboardingGetStarted": "Rozpocznij",
+  "@onboardingGetStarted": {
+    "description": "Get started button label on onboarding page 2"
+  },
+
+  "welcomeTitle": "Witaj w Open Aqua",
+  "@welcomeTitle": {
+    "description": "Welcome screen title"
+  },
+
+  "welcomeSubtitle": "Zaloguj si\u0119 aby zarz\u0105dza\u0107 swoimi akwariami i monitorowa\u0107 parametry wody",
+  "@welcomeSubtitle": {
+    "description": "Welcome screen subtitle"
+  },
+
+  "continueWithEmail": "Kontynuuj z Email",
+  "@continueWithEmail": {
+    "description": "Email authentication button label"
+  },
+
+  "continueWithGoogle": "Kontynuuj z Google",
+  "@continueWithGoogle": {
+    "description": "Google authentication button label"
+  },
+
+  "googleLoginComingSoon": "Logowanie Google - wkr\u00f3tce dost\u0119pne",
+  "@googleLoginComingSoon": {
+    "description": "Snackbar message when Google login is tapped"
+  },
+
+  "termsPrefix": "Rejestruj\u0105c si\u0119 akceptujesz ",
+  "@termsPrefix": {
+    "description": "Terms footer prefix text"
+  },
+
+  "termsOfService": "Regulamin",
+  "@termsOfService": {
+    "description": "Terms of Service link text"
+  },
+
+  "termsAnd": " i ",
+  "@termsAnd": {
+    "description": "Conjunction between terms and privacy links"
+  },
+
+  "privacyPolicy": "Polityk\u0119 Prywatno\u015bci",
+  "@privacyPolicy": {
+    "description": "Privacy Policy link text"
+  },
+
+  "loginTitle": "Logowanie",
+  "@loginTitle": {
+    "description": "Login screen title in app bar"
+  },
+
+  "loginPlaceholderTitle": "Ekran logowania",
+  "@loginPlaceholderTitle": {
+    "description": "Placeholder title on login screen"
+  },
+
+  "loginPlaceholderSubtitle": "Formularz logowania zostanie dodany w kolejnej iteracji",
+  "@loginPlaceholderSubtitle": {
+    "description": "Placeholder subtitle on login screen"
+  }
+}

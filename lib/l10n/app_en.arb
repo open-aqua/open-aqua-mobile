@@ -1,0 +1,30 @@
+{
+  "@@locale": "en",
+
+  "appName": "Open Aqua",
+  "versionLabel": "Version {version}",
+
+  "onboardingTitle1": "Your aquarium under control",
+  "onboardingSubtitle1": "Monitor water parameters in real time and take care of your inhabitants' health",
+  "onboardingNext": "Next",
+
+  "onboardingTitle2": "Join the world of aquaristics",
+  "onboardingSubtitle2": "Manage your aquariums, track parameters, and discover new species",
+  "onboardingGetStarted": "Get Started",
+
+  "welcomeTitle": "Welcome to Open Aqua",
+  "welcomeSubtitle": "Sign in to manage your aquariums and monitor water parameters",
+
+  "continueWithEmail": "Continue with Email",
+  "continueWithGoogle": "Continue with Google",
+  "googleLoginComingSoon": "Google login - coming soon",
+
+  "termsPrefix": "By signing up you accept the ",
+  "termsOfService": "Terms of Service",
+  "termsAnd": " and ",
+  "privacyPolicy": "Privacy Policy",
+
+  "loginTitle": "Login",
+  "loginPlaceholderTitle": "Login screen",
+  "loginPlaceholderSubtitle": "Login form will be added in the next iteration"
+}
